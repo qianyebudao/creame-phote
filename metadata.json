@@ -1,0 +1,8 @@
+{
+  "name": "CityLens AR Tour",
+  "description": "Snap a photo of any landmark to instantly get a narrated history lesson and AR-style info overlay.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
